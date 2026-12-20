@@ -7,8 +7,6 @@
    <img src="Vid_DOOM32.gif" alt="DOOM32 OLED Demo">
 </p>
 
-[Watch full video (Vid_DOOM32.mp4)](Vid_DOOM32.mp4)
-
 ## Overview
 
 Hardware adaptation of [HenrysCat/cyd-doom](https://github.com/HenrysCat/cyd-doom) (based on GBADoom / PrBoom) for the ideaSpark ESP32 OLED-0.96 V3.0 board.
