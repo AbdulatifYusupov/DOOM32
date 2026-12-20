@@ -4,11 +4,9 @@
 
 ## Demo
 
-<video src="Vid_DOOM32.mp4" controls width="100%">
-  Your browser does not support embedded videos.
-</video>
+![DOOM32 OLED Demo](Vid_DOOM32.gif)
 
-[Watch demo video](Vid_DOOM32.mp4)
+[Watch full video (Vid_DOOM32.mp4)](Vid_DOOM32.mp4)
 
 ## Overview
 
