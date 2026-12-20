@@ -1,0 +1,16 @@
+# PlatformIO
+.pio/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Backup and temporary files
+*.backup
+*.bak
+*~
+
+# DOOM game assets
+*.wad
+*.WAD
