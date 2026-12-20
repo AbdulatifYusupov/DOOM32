@@ -7,8 +7,6 @@
    <img src="Vid_DOOM32.gif" alt="DOOM32 OLED Demo">
 </p>
 
-![DOOM32 OLED Demo](Vid_DOOM32.gif)
-
 [Watch full video (Vid_DOOM32.mp4)](Vid_DOOM32.mp4)
 
 ## Overview
