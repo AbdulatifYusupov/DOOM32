@@ -2,8 +2,6 @@
 
 **Real DOOM running natively on an ESP32-WROOM-32 with a 0.96" monochrome OLED, without PSRAM.**
 
-Yes. It actually runs DOOM.
-
 ## Demo
 
 <video src="Vid_DOOM32.mp4" controls width="100%">
