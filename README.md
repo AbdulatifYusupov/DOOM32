@@ -3,6 +3,9 @@
 **Real DOOM running natively on an ESP32-WROOM-32 with a 0.96" monochrome OLED, without PSRAM.**
 
 ## Demo
+<p align="center">       
+   <img src="Vid_DOOM32.gif" alt="DOOM32 OLED Demo">
+</p>
 
 ![DOOM32 OLED Demo](Vid_DOOM32.gif)
 
