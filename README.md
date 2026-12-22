@@ -13,7 +13,9 @@ Hardware adaptation of [HenrysCat/cyd-doom](https://github.com/HenrysCat/cyd-doo
 
 The original project targets a 320×240 SPI display. This version replaces the display driver with SSD1306 OLED support. The engine runs fully on the ESP32 — no external PC or streaming required.
 
-**~27–30 FPS** engine updates · **~82 KB** free heap
+**~30 FPS** engine updates · frame convert ~1.05 ms · OLED I²C transfer ~25.4 ms · **~82 KB** free heap
+
+> Note: ~30 FPS is the engine update rate. Physical OLED refresh rate was not measured separately.
 
 ## Hardware
 
@@ -33,7 +35,8 @@ The original project targets a 320×240 SPI display. This version replaces the d
 - Native GBADoom engine
 - No PSRAM required
 - DOOM Shareware 1.9 support
-- Bayer 4×4 dithering + framebuffer scaling
+- Bayer dithering (4×4 by default, switchable to 2×2)
+- Framebuffer scaling
 - Serial keyboard input
 - Onboard BOOT button support
 - Flash-mapped WAD
@@ -42,15 +45,16 @@ The original project targets a 320×240 SPI display. This version replaces the d
 
 Serial (115200 baud):
 
-| Key     | Action          |
-|---------|-----------------|
-| W / S   | Forward / Back  |
-| A / D   | Turn            |
-| Q / E   | Strafe          |
-| F       | Fire            |
-| Space   | Use / Confirm   |
-| M       | Menu            |
-| T       | Automap         |
+| Key     | Action                          |
+|---------|---------------------------------|
+| W / S   | Forward / Back                  |
+| A / D   | Turn                            |
+| Q / E   | Strafe                          |
+| F       | Fire                            |
+| Space   | Use / Confirm                   |
+| M       | Menu                            |
+| T       | Automap                         |
+| P       | Toggle Bayer 2×2 / 4×4         |
 
 ```bash
 python3 -m serial.tools.miniterm /dev/ttyUSB0 115200
