@@ -208,7 +208,14 @@ static void serialPoll(void)
     unsigned long now = millis();
 
     while (Serial.available()) {
-        int key = serialCharToKey(Serial.read());
+        int c = Serial.read();
+
+        if (c == 'p' || c == 'P') {
+            DisplayToggleDither();
+            continue;
+        }
+
+        int key = serialCharToKey(c);
         if (key < 0)
             continue;
 

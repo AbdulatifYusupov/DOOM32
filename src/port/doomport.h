@@ -39,6 +39,7 @@ void SetupRunIfNeeded(void);
 // The game renders 240x160 8bpp into double buffers owned by display.cpp
 // (exposed through I_GetBackBuffer/I_GetFrontBuffer in the e32 API).
 void DisplayInit(void);
+void DisplayToggleDither(void);
 // Kick an async palette-convert + scaled push of `frame` (120*160 shorts).
 // Blocks only if the previous frame is still being pushed.
 void DisplayPushFrame(const unsigned char* frame);
